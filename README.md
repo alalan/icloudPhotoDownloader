@@ -44,7 +44,7 @@
 ### 1. 初始化环境与编译应用
 
 ```bash
-git clone <你的仓库地址>
+git clone https://github.com/alalan/icloudPhotoDownloader.git
 cd icloudPhotoDownloader
 chmod +x setup.sh
 ./setup.sh
