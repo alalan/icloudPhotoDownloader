@@ -1,0 +1,17 @@
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 编译产物（可通过 ./build_app.sh 或 ./setup.sh 重新生成）
+iCloudPhotoSync.app/
+
+# macOS 系统文件
+.DS_Store
+
+# 同步状态、断点文件与本地会话
+*.part
+.icloud_sync_state.db
+.synced_ids.txt
+.icloud_sync_cookies/
